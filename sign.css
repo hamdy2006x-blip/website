@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url('roboootss.jpg') no-repeat center center/cover;
+    backdrop-filter: blur(6px);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-container {
+     background:white;
+    padding: 70px;
+    border-radius: 50px;
+    width: 600px;
+    text-align: center;
+    color: #c107c7;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.signup-container h2 {
+    margin-bottom: 20px;
+    color: #44035e;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: #000000 solid 2px;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #44035e;
+    color: black;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #44035e;
+}
+
+.divider {
+    margin: 15px 0;
+    position: relative;
+    text-align: center;
+    color: #ccc;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #555;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+.social-login button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.google-btn {
+    background: white;
+    color: #444;
+}
+
+.google-btn img {
+    width: 18px;
+}
+
+.apple-btn {
+    background: black;
+    color: white;
+}
+
+.apple-btn img {
+    width: 18px;
+}
+
+.login-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #44035e;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}

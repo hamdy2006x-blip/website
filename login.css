@@ -1,0 +1,69 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  background: url('robot-bg.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Blur Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+/* Content Box */
+.content-box {
+  position: relative;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.6);
+}
+
+.content-box h1 {
+  font-size: 2em;
+  color: cyan;
+  text-shadow: 0 0 15px cyan;
+  margin-bottom: 15px;
+}
+
+.content-box p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.btn {
+  background: cyan;
+  border: none;
+  padding: 10px 25px;
+  font-size: 1em;
+  color: #000;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00f7ff;
+  box-shadow: 0 0 20px cyan;
+}
